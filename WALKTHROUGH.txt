@@ -1,0 +1,14 @@
+Author: Falilou Balde
+Project: Escape Room
+
+Compile & Run:
+cd src
+javac *.java
+java Main
+
+Winning Walkthrough:
+1. Enter: start
+2. Enter: north
+3. Enter: take key
+4. Enter: unlock door
+5. Enter: exit

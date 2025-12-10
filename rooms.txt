@@ -1,0 +1,24 @@
+Bedroom
+A dimly lit bedroom. A bed sits pushed against the wall. A wooden nightstand beside the bed, with a lamp on top of it. A backpack near the foot of the bed. Two posters hang crookedly on the wall; their edges torn. A closet door filled with all sorts of clothing. To the west, there seems to be a door to the bathroom, while the east leads elsewhere.
+#
+Bathroom
+A small bathroom with tile flooring. A sink sits beneath a spotted mirror with a 'handle' on it. A shower curtain covers the bathtub. A small trash bin rests beside the toilet. Heading east will lead you back to the bedroom.
+#
+Hallway
+A narrow hallway with broken wooden floors. numerous paintings fills its walls, though all the paintings seem to be depicting the same thing? To the end of the hall is a Mysterious man with the name john engraved on his head. To the north and south leads to two completely identical rooms, west leads back to the bedroom and east leads to the livingroom.
+#
+Room 1
+A standard room with a single a single bed and one empty closet.
+#
+Room 2
+A standard room with a single a single bed and a closet filled with clothes.
+#
+Livingroom
+A modest living room with a multiple couches against one wall. A TV rests on a simple stand opposite the couch. There seems to be a man named tobias watching tv. to the west leads back to the narrow hallway, while north leads to the kitchen.
+#
+Kitchen
+A simple kitchen with a counter running along one side. A fridge hums in the corner. A small table with two chairs sits near the center. A dish rack beside the sink holds a few utensils.
+#
+Basement
+A chilly basement with concrete floors and exposed pipes along the ceiling. A metal shelf stands against the wall, filled with old boxes. A workbench sits nearby, scattered with tools. A single hanging bulb provides weak light.
+#
