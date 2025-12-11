@@ -1,14 +1,12 @@
-Author: Falilou Balde
-Project: Escape Room
+Falilou Balde
+Escape Room
 
-Compile & Run:
-cd src
-javac *.java
-java Main
+Simple Walkthrough:
+Starting in the bedroom go west to the bathroom and open the mirror, take the key
+and go back east. Use the key to unlock the hallway door. go east to the hallway and
+east to the living room. Talk to tobias and start the 3rd dialogue, he'll ask for a diary
+which can be found by opening the backpack in the bedroom. after getting the diary give
+it to tobias and get the basement key. From the living room go north to the kitchen, use the
+basement key and go down to the basement. Once in the basement you can get outside.
 
-Winning Walkthrough:
-1. Enter: start
-2. Enter: north
-3. Enter: take key
-4. Enter: unlock door
-5. Enter: exit
+Note: there are other stuff and npc's you can interact with.

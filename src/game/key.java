@@ -16,7 +16,7 @@ public class key extends Item {
 			} else {
 				Game.Getcurrentroom().getExit(0).setLock(false);
 				usedkey = true;
-				Game.print("Using the tool, you are able to open the hallway door");
+				Game.print("Using the key, you are able to open the hallway door");
 			}
 		} else {
 			Game.print("You don't see any way to use the tool...");

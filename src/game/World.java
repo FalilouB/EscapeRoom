@@ -52,7 +52,6 @@ public class World {
 		Item sink = new Item("sink");
 		Item lunchtable = new Item("lunchtable");
 		Item fridge = new Item("fridge");
-		Item basementkey = new basementkey();
 
 		sink.setHeavy(true);
 		lunchtable.setHeavy(true);
@@ -91,10 +90,8 @@ public class World {
 
 		room1.addExit(hallway, 3);
 		room1.addItem(bed1);
-		room1.setLock(true);
 		room2.addExit(hallway, 2);
 		room2.addItem(bed2);
-		room2.setLock(true);
 		
 		livingroom.addExit(hallway, 1);
 		livingroom.addExit(kitchen, 2);
@@ -110,10 +107,9 @@ public class World {
 		kitchen.addItem(lunchtable);
 		kitchen.addItem(fridge);
 		
-		basement.addExit(kitchen, 4);
+		basement.addExit(kitchen, 1);
 		basement.addExit(outside, 2);
 		basement.addItem(equipment);
-		
 		basement.addItem(workbench);
 		basement.setLock(true);
 

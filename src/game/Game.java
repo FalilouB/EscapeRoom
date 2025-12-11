@@ -28,6 +28,7 @@ public class Game {
 		command = command.toLowerCase();
 		command = command.replaceAll("\\b(the|to)\\b","");
 		command = command.replaceAll("\\s+", " ");
+		command = command.trim();
 		String[] a = command.split(" ");
 		String one = a[0];
 	switch (one) {
@@ -60,6 +61,7 @@ public class Game {
 			break;
 		case "exit":
 			System.out.println("Farewell!!");
+			System.exit(0);
 			break;
 		case "load":
 			loadgame();
@@ -167,10 +169,9 @@ public class Game {
 			if (a.getName().equals(i)) {
 				a.use();
 				return;
-			} else {
-				Game.print("You don't have this item yet.");
 			}
 		}
+		Game.print("You don't have this item yet.");
 	}
 	
 	public static void openItem(String name) {
@@ -196,10 +197,9 @@ public class Game {
 			if (a.getName().equals(i)) {
 				a.read();
 				return;
-			} else {
-				Game.print("You don't have this item yet.");
 			}
 		}
+		Game.print("You don't have this item yet.");
 	}
 	
 	public static void talk(String name) {
